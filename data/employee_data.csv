@@ -1,0 +1,6 @@
+customer_id,department,revenue,orders,date
+101,Manufacturing,50000,120,2024-01-10
+102,Sales,70000,150,2024-01-11
+103,Manufacturing,65000,140,2024-01-12
+104,HR,30000,50,2024-01-13
+105,Finance,45000,80,2024-01-14
